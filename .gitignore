@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.DS_Store
+*.local
+ios/App/DerivedData/
+ios/App/Pods/
+*.xcworkspace/xcuserdata/
